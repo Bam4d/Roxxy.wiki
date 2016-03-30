@@ -1,3 +1,11 @@
+***
+
+![roxxy](https://github.com/Bam4d/Roxxy/blob/master/wiki/images/Roxxy.png)
+
+
+***
+
+
 # Roxxy - Rendering Proxxy
 
 Roxxy is a rendering proxy that uses Chromium Embedded Framework (CEF) as a headless browser.
@@ -26,4 +34,3 @@ Roxxy uses facebook's Proxygen server library to wrap Chromium Embedded Framewor
 Concurrency is achieved by starting several browser instances (currently 20 because its hard coded) and putting them into a pool. Each browser is assigned one incoming request at a time, as soon as the HTML has been rendered, this browser is returned back to the pool.
 
 In theory on large servers, the browser pool could consist of several hundred browsers.. meaning very high throughput
-
