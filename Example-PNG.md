@@ -1,4 +1,4 @@
-# Example - Rendering http://new.ycombinator.com as a PNG
+# Example - ycombinator
 
 1. Start the roxxy server:
 
